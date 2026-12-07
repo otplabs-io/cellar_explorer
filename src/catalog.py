@@ -46,6 +46,7 @@ def build():
                 location=' '.join(x for x in (d.get('Location'),d.get('Bin')) if x) or None)
         if rec:
             idn=rec['identity']; c=rec['content']; r=rec['region']; p=records.producer(idn['producer'])
+            if vintage=='NV' and isinstance(idn.get('vintage'),int): it['vintage']=idn['vintage']   # CellarTracker had no year to pick; the sheet names the release
             it.update(status='sheet',record=rec['id'],name=idn['name'],producer=p['name'],style=idn['style'],color=idn.get('color') or {'red':'red','white':'white','rosé':'rosé','orange':'orange'}.get(idn['style']),
                       grapes=[g['name'] for g in idn['grapes']],alcohol=idn.get('alcohol'),region=region(TREE.get(r['node']) and r['node'],r.get('tier'),r.get('vineyard')),
                       structure={label.lower():dots for dots,label,_ in c['taste']},
