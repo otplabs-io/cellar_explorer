@@ -28,7 +28,7 @@ The last command prints an address. Open it on your computer, or on any phone on
 
 ### 1. Get your inventory
 
-**If you use [CellarTracker](https://www.cellartracker.com/):** export "My Cellar" as CSV, with every column.
+**If you use [CellarTracker](https://www.cellartracker.com/):** run `/restock` with no file and Claude Code gets it for you. With Claude in Chrome connected and you signed in to CellarTracker in Chrome, it opens My Cellar, downloads it through CellarTracker's own export link with every column, and takes the file from your Downloads folder. If that can't work, export "My Cellar" yourself as CSV, with every column, and give it the file.
 
 **If you don't:** make a CSV by hand with one row per wine in each bottle size. Copy the layout of `examples/cellar-export.csv`. These columns are required:
 
@@ -65,7 +65,7 @@ Only wines with a sheet appear in the app, so a bottle shows up once its sheet i
 
 ### 3. Keep it up to date
 
-When bottles come and go, export again and run `/restock`. New bottles get sheets. Quantities update. Bottles missing from the export are archived, and nothing is deleted. If an export would archive a large share of your cellar, it stops and asks first, since that's usually a partial export.
+When bottles come and go, run `/restock` again. New bottles get sheets. Quantities update. Bottles missing from the export are archived, and nothing is deleted. If an export would archive a large share of your cellar, it stops and asks first, since that's usually a partial export.
 
 If you'd rather not start from the examples, delete `data/pour.db` before your first import.
 
@@ -80,6 +80,16 @@ On a Mac, keep it running in the background, even after a restart:
 ```bash
 .venv/bin/python src/service.py install
 ```
+
+## Put it on the web
+
+To share it beyond your Wi-Fi, install the [Vercel CLI](https://vercel.com/docs/cli), sign in with `vercel login`, and run:
+
+```bash
+.venv/bin/python src/restock.py deploy
+```
+
+It builds a public copy, stops if it finds an export, a price, a private note or a home-network address in it, and then deploys it to a Vercel project called `cellar-explorer`. Anyone with the address can see your wines and how many bottles you have.
 
 ## What gets drawn
 

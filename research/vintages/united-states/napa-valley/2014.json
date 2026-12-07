@@ -1,0 +1,51 @@
+{
+ "subject": "vintage",
+ "id": "united-states/napa-valley/2014",
+ "read": "2026-12-06",
+ "sources": {
+  "wine-spectator": {"name": "Wine Spectator, 2014 Vintage Report: California Wine Harvest (James Laube, Nov. 17, 2014)", "kind": "critic", "url": "https://www.winespectator.com/articles/2014-vintage-report-california-wine-harvest-50894"},
+  "decanter": {"name": "Decanter, California 2014 vintage at a glance", "kind": "critic", "url": "https://www.decanter.com/learn/vintage-guides/california-2014-vintage-guide-307006/", "note": "Few Napa details. Read through a page summary."},
+  "jancis": {"name": "Jancis Robinson, US 2014 vintage: early, fast, eventful", "kind": "critic", "url": "https://www.jancisrobinson.com/articles/us-2014-vintage-early-fast-eventful", "note": "Napa section only. Read through a page summary."},
+  "wine-independent": {"name": "The Wine Independent, 2014 Napa Valley 10-Years-On", "kind": "critic", "url": "https://thewineindependent.com/articles/2014-napa-valley-10-years-on/", "note": "Read through a page summary."},
+  "nvv": {"name": "Napa Valley Vintners, 2014 vintage, as shown on a stored copy of the page", "kind": "vintage report", "url": "https://www.winewithseth.com/winewiki/2014-napa-valley-vintage/", "note": "This URL is a third-party wiki page that reproduces Napa Valley Vintners' 2014 recap. Not the NVV site itself."},
+  "nvv-chart": {"name": "Napa Valley Vintners vintage chart", "kind": "vintage report", "url": "https://napavintners.com/napa_valley/vintage_charts.asp", "note": "Short 2014 summary only, no ratings."},
+  "nvg": {"name": "Napa Valley Grapegrowers, 2014 harvest (via Wine Industry Advisor, Oct. 10, 2014)", "kind": "vintage report", "url": "https://wineindustryadvisor.com/2014/10/10/napa-valley-grapegrowers-2014-harvest", "note": "Written during harvest."},
+  "suckling": {"name": "James Suckling, Napa Cabernet Sauvignon 2014 Tasting: A Seismic Vintage?", "kind": "critic", "url": "https://www.jamessuckling.com/wine-tasting-reports/napa-cabernet-sauvignon-2014-tasting-a-seismic-vintage"},
+  "vinous": {"name": "Vinous, 2014 Napa Valley Vintage Report (June 2015)", "kind": "critic", "url": "https://vinous.com/articles/2014-napa-valley-vintage-report-jun-2015", "note": "Only the page summary text was seen, not the article."}
+ },
+ "claims": [
+  {"topic": "vintage", "claim": "It was a drought year. The 2013-14 winter was one of California's driest on record. Napa rain was about half of normal, and a Napa grower group put the 2014 total at 50 to 60% of normal.", "source": ["nvv", "nvg", "vinous"], "strength": "Strong"},
+  {"topic": "vintage", "claim": "Heavy rain fell in late February and early March, just before budbreak. It eased most of the water stress and gave the vines a vigorous start.", "source": ["nvv", "wine-spectator", "nvg"], "strength": "Strong"},
+  {"topic": "vintage", "claim": "A warm spring brought early budbreak. Growers saved water because frost protection was not needed.", "source": ["nvv", "wine-independent", "decanter"], "strength": "Medium", "note": "Decanter says early flowering after a mild winter. No source read reports a frost event."},
+  {"topic": "vintage", "claim": "Summer was mild and even, cooler than 2013, with no long heat spikes. Highs were mostly in the 80s and 90s F. Quintessa recalled one 100 F day at its Oakville station.", "source": ["wine-independent", "decanter", "suckling", "wine-spectator"], "strength": "Strong"},
+  {"topic": "vintage", "claim": "Harvest was early, about two weeks ahead of normal. The first sparkling-wine grapes came in July 30, and most reds were picked from late August through September and October. Nearly all picking was done by the third week of October.", "source": ["nvv", "nvv-chart", "wine-independent", "jancis"], "strength": "Strong", "note": "A Napa grower group in October 2014 said the harvest was the earliest since 2004 and finished 5 to 7 days early. Estimates of how early differ a little."},
+  {"topic": "vintage", "claim": "Cabernet Sauvignon ripened close behind the earlier varieties. This crowded the harvest and strained winery logistics. One St. Helena grower started picking Aug. 19 and called it his earliest on record.", "source": ["decanter", "wine-spectator"], "strength": "Medium"},
+  {"topic": "vintage", "claim": "The August 24, 2014 South Napa earthquake (magnitude 6.0, 3:20 a.m.) struck as harvest was starting. It damaged some cellars and wineries, including Hess, Saintsbury and the historic Trefethen winery.", "source": ["nvv", "suckling", "wine-independent"], "strength": "Strong"},
+  {"topic": "vintage", "claim": "The earthquake did not damage vines or fruit on the vine. Some wineries lost a day or two of picking or had to replace equipment. Overall effect on the harvest and on the wines was minimal.", "source": ["nvv", "wine-independent"], "strength": "Strong", "note": "Neither source reports any effect on wine quality. Jancis Robinson says some vintners lost fruit to the quake and a hailstorm together, which is broader than the other sources."},
+  {"topic": "vintage", "claim": "A hailstorm late in the season and some October rain disrupted picking for some growers. Those who avoided both were pleased with the year.", "source": ["jancis", "nvg"], "strength": "Medium", "note": "No date, place or loss figure for the hail was found."},
+  {"topic": "production", "claim": "Most growers reported an abundant crop, above average in quantity and the third big crop in a row after 2012 and 2013.", "source": ["nvv", "wine-independent", "nvv-chart", "vinous"], "strength": "Medium", "note": "Decanter says yields were below average. See conflicts."},
+  {"topic": "vintage", "claim": "Drought stress gave smaller berries and concentrated flavor. Many winemakers credited this for the year's quality. Members of the Napa Valley Vintners described the year as excellent.", "source": ["nvv", "nvv-chart"], "strength": "Medium", "quote": "excellent", "note": "A producer-body view, not independent of the growers."},
+  {"topic": "tasting", "claim": "The Cabernets are supple, with dark fruit, rich tannins and full bodies. They have more depth than 2012 but less concentration than 2013.", "source": ["decanter", "suckling"], "strength": "Medium"},
+  {"topic": "tasting", "claim": "The Wine Independent finds the 2014 Cabernets more forward, fruity and open than the structured 2013s. It notes floral, savory and red-berry notes, and says the 2014s are more developed than the 2013s and drinking well.", "source": ["wine-independent"], "strength": "Medium", "note": "One critic, looking back after 10 years."},
+  {"topic": "window", "claim": "Suckling says most 2014 Cabernets can be enjoyed now or aged, with many able to go well past 10 years. A Freemark Abbey winemaker suggested some could last 20 to 30 years.", "source": ["suckling"], "strength": "Weak", "note": "One critic plus one producer's opinion."},
+  {"topic": "standing", "claim": "Wine Spectator at harvest called it a dream vintage, comparable to 2012 and 2013. Vinous says the best wines are aromatically expressive, rich and energetic, with striking balance.", "source": ["wine-spectator", "vinous"], "strength": "Medium", "note": "Wine Spectator wrote during harvest, before the wines were made. Vinous text seen only as a page summary."}
+ ],
+ "conflicts": [
+  "Yields: Napa Valley Vintners, The Wine Independent and Vinous describe an abundant, above-average crop. Decanter says yields were below average. The weight of sources favors abundant.",
+  "Drought length: Decanter calls it the second drought vintage in a row. A Napa grower group says a third straight drought year.",
+  "How early: about two weeks early (Napa Valley Vintners, Wine Independent) versus 5 to 7 days early at the end of harvest (Napa grower group). Wine Spectator gives a start of Aug. 19 at one St. Helena vineyard.",
+  "Earthquake effects: Napa Valley Vintners says no vine or fruit damage and minimal harvest impact. Jancis Robinson says some vintners lost fruit to the quake and a hailstorm together."
+ ],
+ "gaps": [
+  "No frost event in 2014 was found in any source read.",
+  "No flowering detail beyond Decanter's 'early flowering'. No set dates or fruit-set report.",
+  "No tonnage figure for Napa 2014 was found. Only a statewide August forecast of 3.9 million tons.",
+  "The hailstorm date and area were not found.",
+  "Napa Valley Vintners' own site was not read for the recap. The text came from a stored third-party copy.",
+  "Most pages were read through summaries, not full text. The Vinous article was not read.",
+  "No source covers white wines in detail, apart from aromatic whites coming in early August."
+ ],
+ "sheet": {
+  "vintage": "A dry, early year. Rain came just before budbreak, the summer stayed mild, and the crop was generous. The reds are supple and dark-fruited. The August 24 earthquake hit cellars but not the vines or the quality."
+ }
+}

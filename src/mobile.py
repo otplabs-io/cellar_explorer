@@ -25,7 +25,7 @@ ROCKS=json.load(open(os.path.join(B.ROOT,'regions','rock-types.json'),encoding='
 def _site():
     p=os.path.join(B.ROOT,'app','site.local.json')   # your own settings, kept out of git
     return json.load(open(p if os.path.exists(p) else os.path.join(B.ROOT,'app','site.json'),encoding='utf-8'))
-ATLAS_URL=_site()['atlas_url']
+ATLAS_URL=os.environ['CELLAR_ATLAS_URL'] if 'CELLAR_ATLAS_URL' in os.environ else _site()['atlas_url']   # the public build sets it (empty hides the links)
 ROCK_WORDS={'chalk':'chalk','albariza':'chalk','marl':'marl','limestone':'limestone','calcareous':'limestone','volcanic':'volcanic','basalt':'volcanic','tuff':'volcanic','lava':'volcanic',
             'granite':'granite','schist':'schist','slate':'schist','llicorella':'schist','galestro':'schist','gneiss':'schist','gravel':'gravel','pebble':'gravel','sandstone':'sandstone',
             'sand':'sand','alluvi':'alluvium','loess':'loess','clay':'clay','shale':'shale'}

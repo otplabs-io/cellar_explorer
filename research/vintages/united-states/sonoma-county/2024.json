@@ -1,0 +1,49 @@
+{
+ "subject": "vintage",
+ "id": "united-states/sonoma-county/2024",
+ "read": "2026-12-06",
+ "sources": {
+  "scw": {"name": "Sonoma County Winegrowers, Sonoma County's \"Smooth\" and \"Outstanding\" 2024 Winegrape Harvest", "kind": "vintage report", "url": "https://sonomawinegrape.org/?p=4315", "note": "Read via the Wine Industry Advisor repost (wineindustryadvisor.com/2024/10/31/sonoma-countys-smooth-and-outstanding-2024-winegrape-harvest/) and a WineWiki copy of the same text. Mostly grower quotes."},
+  "wine-institute": {"name": "Wine Institute, 2024 Harvest Report (California), Sonoma County section", "kind": "official", "url": "https://iwfs.org/assets/upload/regions/americas/blog/WebPage.pdf", "note": "State trade association summary dated November 2024, hosted as a PDF on iwfs.org. No author named. Read through a page summary."},
+  "ridge": {"name": "Ridge Vineyards, 2024 Harvest Report, Sonoma", "kind": "producer", "url": "https://www.ridgewine.com/about/news/2024-harvest-report-sonoma/", "note": "Inland Sonoma sites (Dry Creek area), not the coast."},
+  "vinous": {"name": "Vinous (Antonio Galloni), Going to California: Sonoma's 2024s and 2023s", "kind": "critic", "url": "https://v1.vinous.com/articles/going-to-california-sonoma-s-2024s-and-2023s-jan-2026", "note": "Read through a page summary. Subscriber site, so full text may not have loaded."},
+  "wineindustryadvisor-ca": {"name": "Wine Industry Advisor, California 2024 Winegrape Harvest Begins Early and Delivers High Quality", "kind": "general", "url": "https://wineindustryadvisor.com/2024/11/26/california-2024-winegrape-harvest-begins-early-and-delivers-high-quality/", "note": "Statewide piece. Sonoma content is one Healdsburg winemaker (MacRostie)."},
+  "wine-spectator": {"name": "Wine Spectator, California Pinot Noir tasting report, 2024 and 2023", "kind": "critic", "url": "https://www.winespectator.com/articles/california-pinot-noir-tasting-report-2024-2023-093026", "about": "Statewide Pinot Noir, not Sonoma only.", "note": "Paywalled. Only the introduction loaded."}
+ },
+ "claims": [
+  {"topic": "vintage", "claim": "Winter rain was healthy after a wet 2023. Rain recharged aquifers and reservoirs, so water supply was not a worry.", "source": ["wine-institute", "ridge"], "strength": "Medium", "quote": "recharged aquifers and reservoirs", "note": "Ridge (inland Dry Creek) reports nearly 25 inches in January and 43 inches by end of March. The Wine Institute gives no figures. Neither is a coastal source."},
+  {"topic": "vintage", "claim": "Spring was cool. Budbreak came on a roughly normal schedule (March 19 at Ridge inland), and bloom ran mid to late May.", "source": ["scw", "ridge"], "strength": "Medium", "note": "Cool spring is from the county trade body. Dates are from one inland producer."},
+  {"topic": "vintage", "claim": "Flowering and fruit set went well. Good budbreak and flowering led to full cluster set and an excellent crop. May rain was seen as helpful.", "source": ["wine-institute", "vinous"], "strength": "Medium", "note": "Two sources, but both are broad summaries. No coast-specific set report found."},
+  {"topic": "vintage", "claim": "Frost was not reported as a problem in any source read.", "source": ["reading"], "strength": "Weak", "note": "Absence of mention, not a finding. No source addresses frost directly."},
+  {"topic": "vintage", "claim": "Midsummer was hot. A heat wave came around the start of July. Ridge recorded 100 F on July 1, then a week of 96 to 107 F, its hottest week since the September 2022 heat dome. Sunburn trimmed crop on some inland varieties.", "source": ["ridge", "vinous"], "strength": "Medium", "note": "Vinous dates the first heat wave to late June, lasting about a week. Dates differ slightly but overlap. Ridge is inland. No coast temperature record found."},
+  {"topic": "vintage", "claim": "After the early heat, conditions were mostly benign. Vinous notes a later, longer heat period from late September into early October. MacRostie reports high heat in late August and early September, then cooler weather.", "source": ["vinous", "wineindustryadvisor-ca"], "strength": "Medium", "note": "Timing of the late heat differs between the two. The Wine Institute says a couple of warm spells near harvest did no harm."},
+  {"topic": "vintage", "claim": "The final stretch before and during harvest was mild, with warm days and cool nights. No rain threatened the harvest, unlike 2023.", "source": ["scw", "wine-institute"], "strength": "Strong", "quote": "mild daytime temperatures and cool nights arrived", "note": "Two sources agree. SCW is a trade body, so promotional by nature."},
+  {"topic": "vintage", "claim": "Harvest began early to mid August, which growers called a return to normal after the late 2023 start. It ended in late October. The season ran one to two weeks shorter than most.", "source": ["scw", "wine-institute"], "strength": "Strong", "note": "Examples: sparkling picks from August 8, a Sonoma Valley grower August 17 to October 18, Ridge's first pick August 21. The Wine Institute says most wineries finished two to four weeks ahead of 2023."},
+  {"topic": "production", "claim": "Yields were average to somewhat above average. The Wine Institute says above average county-wide. One grower said slightly above average, with Cabernet a little light. Tonnage varied by grape and AVA.", "source": ["wine-institute", "scw"], "strength": "Medium", "note": "No county tonnage figure found. The crop report for 2024 was not located."},
+  {"topic": "production", "claim": "Pinot Noir yields varied by site. The best wines came where yields were low to moderate.", "source": ["vinous"], "strength": "Weak", "note": "One critic."},
+  {"topic": "tasting", "claim": "White wines were the standout of the vintage. Vinous calls them the most consistently impressive wines of 2024, naming Sauvignon Blanc, blends and Chardonnay, with energy, structure and site character.", "source": ["vinous"], "strength": "Medium", "note": "One critic, but a leading one. The Wine Institute separately calls whites bright and aromatic with good acidity."},
+  {"topic": "tasting", "claim": "Chardonnay and Sauvignon Blanc were aromatic and complex. Cooler weather after the late summer heat gave Pinot Noir and Chardonnay about two extra weeks on the vine.", "source": ["wineindustryadvisor-ca"], "strength": "Weak", "quote": "an extra two weeks for Pinot Noir and Chardonnay to recover on the vine", "note": "One Healdsburg producer."},
+  {"topic": "tasting", "claim": "On the West Sonoma Coast, Chardonnay may prove more interesting than Pinot Noir in 2024.", "source": ["vinous"], "strength": "Weak", "note": "One critic's opinion, and it is the only coast-specific comment found."},
+  {"topic": "tasting", "claim": "Pinot Noir was the most variable grape. Some wines are exceptional, especially at low to moderate yields or on cold sites that got more heat. Others are lighter in structure.", "source": ["vinous"], "strength": "Weak", "note": "One critic. Statewide, Wine Spectator calls the 2024 Pinots generous and immediately drinkable, but not the equal of 2023 or 2021."},
+  {"topic": "tasting", "claim": "Reds showed exceptional color, aromatic intensity and balance. Syrah is described as consistently beautiful, and Cabernet as strong.", "source": ["wine-institute", "vinous"], "strength": "Medium", "note": "Wine Institute is a trade summary. Vinous covers Syrah and Cabernet."},
+  {"topic": "tasting", "claim": "Zinfandel field blends from Sonoma Valley and Russian River Valley have more fruit weight than 2023 and a balance like 2021, with less mid-palate intensity.", "source": ["vinous"], "strength": "Weak", "note": "One critic."},
+  {"topic": "standing", "claim": "Growers rated quality as outstanding across the region. One said it was among the best of his 48 years.", "source": ["scw", "wine-institute"], "strength": "Medium", "note": "Trade body and growers, so promotional by nature. Statewide, Wine Spectator rates 2024 Pinot Noir 92 points overall."}
+ ],
+ "conflicts": [
+  "Heat wave timing: Ridge puts the hot spell at July 1 and the week after. Vinous says late June for about a week. They overlap, but the user's early-July framing is only partly confirmed.",
+  "Harvest timing: SCW calls an early to mid August start a return to normal. The Wine Institute says 2024 finished two to four weeks ahead of 2023. Both fit, since 2023 was late.",
+  "Late heat: MacRostie places heat in late August and early September. Vinous places a longer, more intense spell from late September into early October. The Wine Institute says warm spells did no harm."
+ ],
+ "gaps": [
+  "No Sonoma Coast, Fort Ross-Seaview or Petaluma Gap vintage report found. The coast is covered only by one critic line (Vinous).",
+  "No frost or hail reports found.",
+  "No county tonnage or crop report figure for 2024.",
+  "No quantified coastal temperature data for the July heat. Ridge's figures are inland.",
+  "A Ceritas newsletter that appeared in searches describes Santa Cruz Mountains sites, not Sonoma, so it was not used.",
+  "Vinous and Wine Spectator are subscriber sites. Only summaries or introductions were read.",
+  "Decanter's California 2024 report had no usable Sonoma detail."
+ ],
+ "sheet": {
+  "vintage": "A wet winter, a cool spring and a hot spell around early July. Harvest started in early to mid August and the finish was mild and dry. Whites were the standout, with bright fruit and good acidity. Pinot Noir varied more by site."
+ }
+}
